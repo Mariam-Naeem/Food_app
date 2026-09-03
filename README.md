@@ -1,16 +1,66 @@
-# food_app
+# 🍽️ Food App
 
-A new Flutter project.
+A Flutter food discovery application that allows users to explore and discover different meals through categories and countries.
 
-## Getting Started
+The app provides an easy-to-use interface for browsing meals, searching for specific dishes, and viewing detailed information about each meal.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+* 🏠 Browse meals from the home screen
+* 🍴 Explore meals by different categories
+* 🌍 Discover meals by country
+* 🔍 Search for meals
+* 📖 View detailed meal information
+* 🌐 Fetch meal data from a REST API
+* ⚡ State management using Cubit
+* 🧭 Navigation using GoRouter
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Technologies & Tools
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Flutter**
+* **Dart**
+* **Cubit / flutter_bloc**
+* **REST API**
+* **GoRouter**
+* **JSON**
+* **API Data Modeling**
+
+
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have Flutter installed on your machine.
+
+
+
+## 📱 Main Screens
+
+The application includes:
+
+* **Home Screen** — Browse available meals.
+* **Categories Screen** — Explore meals based on categories.
+* **Meal Details Screen** — View detailed information about a selected meal.
+* **Search** — Find meals quickly.
+* **Country Meals** — Explore meals based on their country.
+
+## 🎯 What I Practiced
+
+This project helped me practice:
+
+* Flutter UI development
+* REST API integration
+* JSON data modeling
+* State management using Cubit
+* Application navigation with GoRouter
+* Organizing Flutter project structure
+* Working with dynamic API data
+
+## 👩‍💻 Developer
+
+**Mariam Naeem**
+
+Flutter Developer
+
+⭐ Feel free to explore the project and give it a star if you find it useful.
